@@ -6,7 +6,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 BASE = "https://wooajeongi.wooahouse.com"
 SITE = "우아전기요금"
-NAVER_TOKEN = ""      # 네이버 서치어드바이저 메타태그 값 — 사용자 발급 후 입력
+NAVER_TOKEN = "622bfd03614d3f35577d888a8718e3c02e0d4667"      # 네이버 서치어드바이저 메타태그 값 — 사용자 발급 후 입력
 esc = html.escape
 
 NAV = [("사용량별 요금", "/kwh/"), ("가전제품별", "/appliance/"), ("월별 요금", "/month/"), ("누진제", "/nujin/"), ("계산 기준", "/about/")]
